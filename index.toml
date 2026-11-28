@@ -152,7 +152,7 @@ preserve = true
 
 [[files]]
 file = "config/cobbleplus/friendpack_keys.txt"
-hash = "dec8c3dc04b0b509d27b96af0352ceffcde35003f06af4a466b2f0dcf7f99895"
+hash = "95fda50dacce1c14eb7fa875e265860a215afd02141d104d4273ab6b54fc119d"
 
 [[files]]
 file = "config/cobbleplus/friendpack_resourcepacks.json"
@@ -673,6 +673,10 @@ file = "mods/cobbleplus-1.4.31.jar"
 hash = "0284d8a5e6d22bcea46bd85201e0ffd4ef21d7f179f279a9d6c75e578505fbd1"
 
 [[files]]
+file = "mods/cobbleplus-1.4.36.jar"
+hash = "7c111c91cadac5006a1abb43d08f4248bd27906344fda2645a13bf6611c9c1f8"
+
+[[files]]
 file = "mods/cobbleverse-badges.pw.toml"
 hash = "1ea3547c4de9f968efebd4aacedf11dad00069eceb4ae46b2aeb365a6d998e6c"
 metafile = true
@@ -1025,6 +1029,21 @@ metafile = true
 [[files]]
 file = "mods/villagerconfig.pw.toml"
 hash = "fb8b1c6233785b9445b16cb7acb2a1cf8824fcc990a8d3750d1131a27abd2e75"
+metafile = true
+
+[[files]]
+file = "mods/waterframes.pw.toml"
+hash = "1d1f81f274b5d4cfb1219ccd5c8bbe0303bb152d3e6c1c49ad4c44d566af5cc0"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-binaries.pw.toml"
+hash = "d6c31ccb935f569287685cad418c4904a230b85422bc54fa93f2e682a02ebbf8"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+hash = "86c9545ed7be1ff6920ac61ee56f7ff8934654083cbd1bc5032089483cbce42d"
 metafile = true
 
 [[files]]
