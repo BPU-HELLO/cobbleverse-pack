@@ -152,7 +152,7 @@ preserve = true
 
 [[files]]
 file = "config/cobbleplus/friendpack_keys.txt"
-hash = "dec8c3dc04b0b509d27b96af0352ceffcde35003f06af4a466b2f0dcf7f99895"
+hash = "0374392ccc86c704a356fe73eea44c1f7c694d17c47749fbc06a4ea4b87b624f"
 
 [[files]]
 file = "config/cobbleplus/friendpack_resourcepacks.json"
@@ -209,7 +209,7 @@ hash = "1ce885893c1db8bb4ebc70e60f08eea72b330e9a3e6ec74809eae71e8fc5b367"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "6f839fad9a09709e9c2d1b269218da6a515ea31495575de5bdbc901147740327"
+hash = "535db450a125a856472e38d6c9cd7ed94961e83a9c19fcaab25c6b6ccb515c60"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_title.txt"
@@ -669,8 +669,12 @@ hash = "1195ca01772162cd080300582ee5120889156b31cd09be137235b04f04e4a7ff"
 metafile = true
 
 [[files]]
-file = "mods/cobbleplus-1.4.48.jar"
-hash = "c6e9c0cb4b19a897cd77bbbabcb98662cdc48315fa2de33eb89fd0bcc5ea1d28"
+file = "mods/cobbleplus.jar"
+hash = "3f790aa2ca61eb864a106e667ae1f45e58b52f572efd338f90de28e73e1fc33b"
+
+[[files]]
+file = "mods/cobbleraid.jar"
+hash = "4f24bd82b11ce5d5c6463e7298e97164bd532785c684649a280042228d5cdd15"
 
 [[files]]
 file = "mods/cobbleverse-badges.pw.toml"
