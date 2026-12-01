@@ -670,7 +670,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleplus.jar"
-hash = "3f790aa2ca61eb864a106e667ae1f45e58b52f572efd338f90de28e73e1fc33b"
+hash = "33b50791a0f62b16df243ea9b82e7c08ac50dec3da09eabe8b7e200aaaa99ab0"
 
 [[files]]
 file = "mods/cobbleraid.jar"
@@ -1023,7 +1023,7 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "5e2de893d8c5c257d9fff0d62293b436989f6065b31f4d6c4490df422cf84bcc"
+hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
 metafile = true
 
 [[files]]
