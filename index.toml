@@ -1023,7 +1023,7 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
+hash = "5e2de893d8c5c257d9fff0d62293b436989f6065b31f4d6c4490df422cf84bcc"
 metafile = true
 
 [[files]]
