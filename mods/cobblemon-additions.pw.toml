@@ -1,13 +1,13 @@
 name = "Cobblemon additions"
-filename = "cobblemon-additions-4.1.6.jar"
+filename = "cobblemon-additions-5.0.0-RC4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/W2pr9jyL/versions/degN5DK4/cobblemon-additions-4.1.6.jar"
+url = "https://cdn.modrinth.com/data/W2pr9jyL/versions/AgwIqfiD/cobblemon-additions-5.0.0-RC4.jar"
 hash-format = "sha512"
-hash = "7486248caac72775c49b0041ca2af27c947e4d89deecc58400779616a43b4b3df2cbc18c72778e3efba2b939d24cbdbad9ff7c6ed6ccea9d155ac24849e04a69"
+hash = "7bd6dbebbc210f32827e985a655ac85303a9f7a2699ed8ef3e0633198b3d9a1f3940dc7d8b61f81c4d9529a90ef90ba7774b1b5f63b56e0a5fd6ce0f29f62ea0"
 
 [update]
 [update.modrinth]
 mod-id = "W2pr9jyL"
-version = "degN5DK4"
+version = "AgwIqfiD"

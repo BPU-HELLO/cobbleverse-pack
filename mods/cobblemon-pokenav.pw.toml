@@ -1,13 +1,13 @@
 name = "Cobblemon PokeNav"
-filename = "cobblenav-fabric-2.4.2.jar"
+filename = "cobblenav-fabric-2.4.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
+url = "https://cdn.modrinth.com/data/bI8Nt3uA/versions/jdZuNQBF/cobblenav-fabric-2.4.3.jar"
 hash-format = "sha512"
-hash = "13429b8fffb07fde6781405d0b8df9b4ed490a2d6b77e61a284753131a22b68b4f236daa56a873f5268d0883f2d2800f82a4f1950357d4d03394ba216424a8bc"
+hash = "41bb2daa7299f0dff3f2b5b3e3c6181064487db744a4fbfe516af5ffcba02710e8c2d0e4dec506f2e1fb7c2eaf9751b0fb3e65b7fb1c36054546ba3ab21c32b9"
 
 [update]
 [update.modrinth]
 mod-id = "bI8Nt3uA"
-version = "wq3mHFqw"
+version = "jdZuNQBF"

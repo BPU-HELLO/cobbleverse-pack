@@ -1,13 +1,13 @@
 name = "OS Cobblemon Library"
-filename = "os-cobblemon-library-fabric-1.5.2.jar"
+filename = "os-cobblemon-library-fabric-1.7.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8hdkMUPs/versions/hT3yLdDC/os-cobblemon-library-fabric-1.5.2.jar"
+url = "https://cdn.modrinth.com/data/8hdkMUPs/versions/UcsY0CbN/os-cobblemon-library-fabric-1.7.0.jar"
 hash-format = "sha512"
-hash = "e85ae53f2b2b9e2a4b8c8ecee4d53238b4e2bb5c4091b23fe66f9092c1251e748761eee52a80a9273cabd01ddcec755977ab0167018c2d1e70deb5ba31548f71"
+hash = "dc10a3ff15c817a4666a223b5e1c0c3ca616c4e1bd065ef3c6bb1fb7275db4f8b817092a3e345de260b4037ecd31d9049e8e83bc2ecc44874edc94d906f877e3"
 
 [update]
 [update.modrinth]
 mod-id = "8hdkMUPs"
-version = "hT3yLdDC"
+version = "UcsY0CbN"

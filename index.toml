@@ -556,7 +556,12 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "0fb3808193da9b587367337d12d202d7b006e2522637a6502913d66a84f8626f"
+hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
+metafile = true
+
+[[files]]
+file = "mods/asymmetric-battles-api.pw.toml"
+hash = "9efce9464fd2b70dd4eaf8ca1618dcbbfda45ee31b78ae8d26eeef5a1e9722d1"
 metafile = true
 
 [[files]]
@@ -581,12 +586,17 @@ metafile = true
 
 [[files]]
 file = "mods/biome-replacer.pw.toml"
-hash = "1a9e41a00f4eb1791976f40a3b0a77627be01b412da7e9f34a049aac7662404f"
+hash = "99b78eefd38915186e1827333113ca622df9b96864305bddc891020c0b5f82f2"
 metafile = true
 
 [[files]]
 file = "mods/carved-wood.pw.toml"
 hash = "eba125ca58072ca631cafdc7e8ecab57b188c61193b8e6483eac97c05fd00d4f"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "a4d21da45c40e8f1e3b76c9855ea3f1c15736cf2b12475e9de3efd05f8f48a8d"
 metafile = true
 
 [[files]]
@@ -601,17 +611,17 @@ metafile = true
 
 [[files]]
 file = "mods/cobbledollars.pw.toml"
-hash = "25f8930a5814dfd54e697263a558293058e6c07603a44169b55e9fcea5ffd2e7"
+hash = "b61d3783e85f963d6235bf86e0d09a3f9e0030634654b07327600ca6b939d627"
 metafile = true
 
 [[files]]
 file = "mods/cobblefurnies.pw.toml"
-hash = "4ea6079e726435a8a9ecc92824c9bd2e0636495a4d73f8641e014cd5060c4d45"
+hash = "bc4e4ba104df378021e1a23677456f688026bd24f798f9b1c1dd817d8a420fb4"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-additions.pw.toml"
-hash = "890c06908f2ff2abcbaed7af89583e639750b52762005eb121158d01fc51a8ab"
+hash = "81984cd419e2f1f5cae4e226e7f834f20abb894a4a831c06d106eb3a73b76959"
 metafile = true
 
 [[files]]
@@ -630,7 +640,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
-hash = "b2b561dbbbeb422a9ab4b8e714db3f1a56c571c3f45536226fc9393e7ee1a82e"
+hash = "fff31a4e1b8891e2d654b3be08a85a8c09083b0203964c1aebb656b8371855fb"
 metafile = true
 
 [[files]]
@@ -640,12 +650,12 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-pokenav.pw.toml"
-hash = "8584c4ddc7b0815a4eca637dbce6d222294e4f55c31aabaff927fd963a37feba"
+hash = "a85813d349f2c6a0fc071268650557f96b5facc3ac50c2697f1fe86a69dd6eb1"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-raid-dens-icons.pw.toml"
-hash = "f939a6210060f3d8ee7d25cac22e6461b85ebcee22fc64ad3ad48520f17a4f46"
+hash = "924979a9a71e833b46f6ef2d60ac52371b7cb5c8e376488b924c080fbdca82f8"
 metafile = true
 
 [[files]]
@@ -665,7 +675,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemonraiddens.pw.toml"
-hash = "1195ca01772162cd080300582ee5120889156b31cd09be137235b04f04e4a7ff"
+hash = "818a46fdce41122af18787c205e0b78105284f7c3a5a381e4e8805820eae2900"
 metafile = true
 
 [[files]]
@@ -718,7 +728,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "eabd4c165faa8a9856264145b56860aca7d580af450e65e45d1f35b5505acb46"
+hash = "84e91e0f43463582f0d1931c3ae874070ca32d9f7535a920b9495b0195c42265"
 metafile = true
 
 [[files]]
@@ -753,7 +763,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "5f62f54e16fdc97a0fb21b63a563583f85d141772f6aa99f68d40cd654b7dc35"
+hash = "8b8bd0d850e997ae5c80d40b1da0d0b04fa08d64a11e6b140bad3f073c6c0434"
 metafile = true
 
 [[files]]
@@ -803,7 +813,7 @@ metafile = true
 
 [[files]]
 file = "mods/legendary-monuments.pw.toml"
-hash = "c8fea5861755e93da97e78e3dfb11f093cdf46ffe891ba6578d3ffed91a5491b"
+hash = "472b9738be68a463a80e7fda2e8986742b6cb67f75102c97740e5160fdc3e275"
 metafile = true
 
 [[files]]
@@ -819,6 +829,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "e10e639f71700a67d7f9b9d747e1685f838d703dadd432464b54e31b26f4742b"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
 metafile = true
 
 [[files]]
@@ -883,12 +898,12 @@ metafile = true
 
 [[files]]
 file = "mods/os-cobblemon-library.pw.toml"
-hash = "c6f88043afb254b244093b458d4c36499e2853597226be7502d140a44989f40b"
+hash = "0db7fde8cedce14b4fe3db6011c5d02c8ac44532316d2da9378877519e6a844a"
 metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "60a3d23eb73106ecb6ba5a391d4539e3557cbd9b1f3611a2de08052155d78b3a"
+hash = "50123c09c4693cf847ac3420fcef7cdb94ba57096b9dbb9f13deabedc8d9f62e"
 metafile = true
 
 [[files]]
@@ -913,7 +928,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokeblocks.pw.toml"
-hash = "2776d6c14fbfbc55183ad6953596ae8e3cf35816813bf8d9cde663044d5c6121"
+hash = "5db32bd841fda8547d27e6c74ca4c11ea9a50285fbade0bed654deb8b5e48db0"
 metafile = true
 
 [[files]]
@@ -953,12 +968,12 @@ metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "ceb180c764fa9c7c12c7e750cc7b726171277cb2b68e47370888c4ff4679a4ed"
+hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
 metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "6c236a3eb1252f7a2e1dba35fb301d41f788358320aad4f2ce97b5dd2d79db3e"
+hash = "e0a1d9bf5386206f3c652c9d422405519110de7c4ab7f9271f4cb355b785e6ae"
 metafile = true
 
 [[files]]
@@ -998,7 +1013,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "a9846f57e65cb82ed1a70f4be20433c15feef57f3da38ee4de053099d3f04a70"
+hash = "a40efab002ea569b9f9b3bb635746cc2d05772c506f2a749dcde7bfe519524b1"
 metafile = true
 
 [[files]]
@@ -1023,7 +1038,7 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
+hash = "5e2de893d8c5c257d9fff0d62293b436989f6065b31f4d6c4490df422cf84bcc"
 metafile = true
 
 [[files]]
@@ -1048,7 +1063,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "442c13fe3b1f0462adf895bbab49388967cafc294f56c57d2d4b1db6b0b24d53"
+hash = "90af0ef891cfeb34d82498cfa71943a63e883fc6f961896ebb10ca78fd366073"
 metafile = true
 
 [[files]]
@@ -1072,8 +1087,13 @@ hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
 
 [[files]]
+file = "mods/zconfig.pw.toml"
+hash = "8f353eed81effd44cc2de464f33e3c772129b15389d2427167c174784400bd23"
+metafile = true
+
+[[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "d7d7ec685479f2db034eb64766e322f22d9a7f65de3e1aaaa33bd004f9b85f02"
+hash = "735995fbc0515fd4bf94fa9a6060ada43620827cfaa9c6dae5d74d7bacc6259e"
 metafile = true
 
 [[files]]

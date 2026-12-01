@@ -1,13 +1,13 @@
 name = "Cobblemon Raid Dens Icons"
-filename = "cri-fabric-1.10.1.jar"
+filename = "cri-fabric-1.11.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ou0WNFNa/versions/D5OvVs5P/cri-fabric-1.10.1.jar"
+url = "https://cdn.modrinth.com/data/Ou0WNFNa/versions/akupxSoZ/cri-fabric-1.11.0.jar"
 hash-format = "sha512"
-hash = "2459c53b0fea68f9ffda56a75b69bfe9a7814afaf3ebe26e25460732e4a10ced276ec369fdf5deb7a8eb5da374be35f5230b3185e7c86cc2d135b50e929a01bb"
+hash = "529621587fbc348baca7141c41872d720253abb2af736b4b16dc5aa78be059a4be66f862e02ec9f2b9911d628272b933b7c5fe0bb163219bb1d9f72b4361a133"
 
 [update]
 [update.modrinth]
 mod-id = "Ou0WNFNa"
-version = "D5OvVs5P"
+version = "akupxSoZ"
