@@ -152,7 +152,7 @@ preserve = true
 
 [[files]]
 file = "config/cobbleplus/friendpack_keys.txt"
-hash = "0374392ccc86c704a356fe73eea44c1f7c694d17c47749fbc06a4ea4b87b624f"
+hash = "dec8c3dc04b0b509d27b96af0352ceffcde35003f06af4a466b2f0dcf7f99895"
 
 [[files]]
 file = "config/cobbleplus/friendpack_resourcepacks.json"
@@ -680,11 +680,11 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleplus.jar"
-hash = "472012ec074aca59c365df1efb6fac11a125bda2fe1a9749b49206d472bcf10f"
+hash = "31b0afc3ad1ede22cbc70860cb574f05a4da5539df5ab0d97fd64bfac7629006"
 
 [[files]]
 file = "mods/cobbleraid.jar"
-hash = "0d20e8243ea03d83054fd14b448c56963d75fc80ba6f218283baa02b7e52329d"
+hash = "b314a8413c855dfff658a8847214120d62616f56faeab3e62c8be0adf665897c"
 
 [[files]]
 file = "mods/cobbleverse-badges.pw.toml"
