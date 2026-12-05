@@ -209,7 +209,7 @@ hash = "1ce885893c1db8bb4ebc70e60f08eea72b330e9a3e6ec74809eae71e8fc5b367"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "535db450a125a856472e38d6c9cd7ed94961e83a9c19fcaab25c6b6ccb515c60"
+hash = "6f839fad9a09709e9c2d1b269218da6a515ea31495575de5bdbc901147740327"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_title.txt"
@@ -680,7 +680,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleplus.jar"
-hash = "744d87e601b9d87b819789e5a62f9d33e501ea94df75616a6f39b52e4f57ca62"
+hash = "6cb3070322d566f50065c0712cab24bd6d1672ae9cb77cee81cd5b33ba3cb217"
 
 [[files]]
 file = "mods/cobbleraid.jar"
