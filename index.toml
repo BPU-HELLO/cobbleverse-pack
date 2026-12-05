@@ -680,7 +680,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleplus.jar"
-hash = "ac305b77b2d49ae48996fe760057de97e90a702fe164a904cd5914c184ee801a"
+hash = "dcc5723e33c5418259c3e89fe1bd65a09c04e2e48b521fbea3096ab0f7425354"
 
 [[files]]
 file = "mods/cobbleraid.jar"
