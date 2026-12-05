@@ -151,10 +151,6 @@ hash = "d9cdbe4c56f4f2099ba600319c833fe8b20d4eb52e060e5b4978bc2e6bf801f4"
 preserve = true
 
 [[files]]
-file = "config/cobbleplus/friendpack_keys.txt"
-hash = "95fda50dacce1c14eb7fa875e265860a215afd02141d104d4273ab6b54fc119d"
-
-[[files]]
 file = "config/cobbleplus/friendpack_resourcepacks.json"
 hash = "66db7ec9fe8f71ab40e7ff2c8241123cc417a580653a3da9996891eaab3c2365"
 
