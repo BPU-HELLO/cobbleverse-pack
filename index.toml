@@ -1,16 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/Veinminer/settings.json"
-hash = "dec9579f750e448f746da9c6ff71fb4ffa83850add772d36e03e350da0967df1"
-preserve = true
-
-[[files]]
-file = "config/VillagerConfig/villagerconfig.json5"
-hash = "5eff6162478691b82242f3574b7f2f5f008406c2ad330fdf4750860044d9f076"
-preserve = true
-
-[[files]]
 file = "config/accessories.json5"
 hash = "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8"
 preserve = true
@@ -66,6 +56,11 @@ hash = "7f772dbb3202da636736ea98587e32da7b4755cde1ec86917d56070c296cea8c"
 preserve = true
 
 [[files]]
+file = "config/cobblemon/main.json"
+hash = "2a3718cdca8597748218f61d6efb73c51cdf59bcb450c2c7df3045c6c28e2d63"
+preserve = true
+
+[[files]]
 file = "config/cobblemon-additions/cobblemon-additions.json"
 hash = "2c93a8fa5c3b00477559fa6d3c55ee833ad628efb4c2a24ad880f6e02677257f"
 preserve = true
@@ -73,11 +68,6 @@ preserve = true
 [[files]]
 file = "config/cobblemon-battle-extras.json"
 hash = "1ef950a30b33d240ed7cf2507f7cf66373d3f312dfa68b6f8914e0ece2b18044"
-preserve = true
-
-[[files]]
-file = "config/cobblemon/main.json"
-hash = "2a3718cdca8597748218f61d6efb73c51cdf59bcb450c2c7df3045c6c28e2d63"
 preserve = true
 
 [[files]]
@@ -247,13 +237,13 @@ hash = "720111b282c3128b3bf9a4d04b4f831f32f51a2a7e04853b92bd18a04f2bce7a"
 preserve = true
 
 [[files]]
-file = "config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+file = "config/iris.properties"
+hash = "74c7bb615c7296c59cecde96ca724c3145ab57df4c973f5807d45f233b2e07c0"
 preserve = true
 
 [[files]]
-file = "config/iris.properties"
-hash = "74c7bb615c7296c59cecde96ca724c3145ab57df4c973f5807d45f233b2e07c0"
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 preserve = true
 
 [[files]]
@@ -337,13 +327,13 @@ hash = "192c0611d5ed1045f3517a0d7554d8d9140f2063a6a64339f849ca561f1fcaac"
 preserve = true
 
 [[files]]
-file = "config/pastureloot-overrides.toml"
-hash = "43aa5947a026a5ed049b137206dcf4c3c3562ce6b416745ef1145d34a9a79f40"
+file = "config/pastureloot.toml"
+hash = "8e55f78d8fda2234b4cd414c9c7eecbd581f1ab1fa95558e3e836a254473e9ba"
 preserve = true
 
 [[files]]
-file = "config/pastureloot.toml"
-hash = "8e55f78d8fda2234b4cd414c9c7eecbd581f1ab1fa95558e3e836a254473e9ba"
+file = "config/pastureloot-overrides.toml"
+hash = "43aa5947a026a5ed049b137206dcf4c3c3562ce6b416745ef1145d34a9a79f40"
 preserve = true
 
 [[files]]
@@ -462,6 +452,16 @@ hash = "30066506123de1613137b21ae1e0794b636c6d513033811571c09df13c28f0b1"
 preserve = true
 
 [[files]]
+file = "config/Veinminer/settings.json"
+hash = "dec9579f750e448f746da9c6ff71fb4ffa83850add772d36e03e350da0967df1"
+preserve = true
+
+[[files]]
+file = "config/VillagerConfig/villagerconfig.json5"
+hash = "5eff6162478691b82242f3574b7f2f5f008406c2ad330fdf4750860044d9f076"
+preserve = true
+
+[[files]]
 file = "config/waystones-common.toml"
 hash = "458740ffac7a161a1cf64128da04779af803b2efe924d61be99f97bd34316936"
 preserve = true
@@ -527,17 +527,13 @@ hash = "c46d28abcf4517b52415afde86b5999412254e8303c425bdb50737ae56e53b36"
 preserve = true
 
 [[files]]
-file = "mods/PastureLoot-fabric-2.0.0+1.21.1.jar"
-hash = "97fafa45204fd79f6d850d60cb35a2b795d29fcf97a7dc5d6845ed83733a3175"
+file = "mods/accessories.pw.toml"
+hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
+metafile = true
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
 hash = "65fafb1360227deebc0ebebacacac77a39183588df734a02dc43199d7652b30d"
-metafile = true
-
-[[files]]
-file = "mods/accessories.pw.toml"
-hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
 metafile = true
 
 [[files]]
@@ -616,6 +612,11 @@ hash = "bc4e4ba104df378021e1a23677456f688026bd24f798f9b1c1dd817d8a420fb4"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon.pw.toml"
+hash = "7b456ba44d7ffde560f6a98edb9012fe17a8e47a74ff3701ec9026c07d5b2c62"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-additions.pw.toml"
 hash = "81984cd419e2f1f5cae4e226e7f834f20abb894a4a831c06d106eb3a73b76959"
 metafile = true
@@ -650,6 +651,11 @@ hash = "a85813d349f2c6a0fc071268650557f96b5facc3ac50c2697f1fe86a69dd6eb1"
 metafile = true
 
 [[files]]
+file = "mods/cobblemonraiddens.pw.toml"
+hash = "818a46fdce41122af18787c205e0b78105284f7c3a5a381e4e8805820eae2900"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-raid-dens-icons.pw.toml"
 hash = "924979a9a71e833b46f6ef2d60ac52371b7cb5c8e376488b924c080fbdca82f8"
 metafile = true
@@ -665,18 +671,8 @@ hash = "ae7e1c76ffda4a7e1a081a62adb26fcfdfd3ce4fe65f12e13b330406aed05ec5"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon.pw.toml"
-hash = "7b456ba44d7ffde560f6a98edb9012fe17a8e47a74ff3701ec9026c07d5b2c62"
-metafile = true
-
-[[files]]
-file = "mods/cobblemonraiddens.pw.toml"
-hash = "818a46fdce41122af18787c205e0b78105284f7c3a5a381e4e8805820eae2900"
-metafile = true
-
-[[files]]
 file = "mods/cobbleplus.jar"
-hash = "caca20118b2f26211ea88ae075071fbe0e8b253c4a955478f0d1ef94dbee2684"
+hash = "e71b21337345b7344732c8d4d5d74c034aee0b4482cb59107947a230e1746e28"
 
 [[files]]
 file = "mods/cobbleraid.jar"
@@ -908,6 +904,10 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
+file = "mods/PastureLoot-fabric-2.0.0+1.21.1.jar"
+hash = "97fafa45204fd79f6d850d60cb35a2b795d29fcf97a7dc5d6845ed83733a3175"
+
+[[files]]
 file = "mods/ping-wheel.pw.toml"
 hash = "4ccbb6584b31d773a90bed3ccaf9704eeec840d3f4e33953b1b7757db6c743f8"
 metafile = true
@@ -1048,13 +1048,13 @@ hash = "1d1f81f274b5d4cfb1219ccd5c8bbe0303bb152d3e6c1c49ad4c44d566af5cc0"
 metafile = true
 
 [[files]]
-file = "mods/watermedia-binaries.pw.toml"
-hash = "d6c31ccb935f569287685cad418c4904a230b85422bc54fa93f2e682a02ebbf8"
+file = "mods/watermedia.pw.toml"
+hash = "86c9545ed7be1ff6920ac61ee56f7ff8934654083cbd1bc5032089483cbce42d"
 metafile = true
 
 [[files]]
-file = "mods/watermedia.pw.toml"
-hash = "86c9545ed7be1ff6920ac61ee56f7ff8934654083cbd1bc5032089483cbce42d"
+file = "mods/watermedia-binaries.pw.toml"
+hash = "d6c31ccb935f569287685cad418c4904a230b85422bc54fa93f2e682a02ebbf8"
 metafile = true
 
 [[files]]
@@ -1107,19 +1107,6 @@ hash = "ec321762010a3b76a93b1560c2d24c361b0bd914a21688d9cfd369a315984696"
 metafile = true
 
 [[files]]
-file = "resourcepacks/COBBLEVERSE RCTmod RP.zip"
-hash = "2cec17def69ce520b07fab67eea8c51a94a410a981d50ca4673e463453530e7b"
-
-[[files]]
-file = "resourcepacks/COBBLEVERSE RP.zip"
-hash = "4ebef172f3b07df43b982507028c9296b5c65843ee81f81ed5aed340d842dc9a"
-
-[[files]]
-file = "resourcepacks/COBBLEVERSE-Soundtrack.pw.toml"
-hash = "de6e185cd6e3a3c6a33ebdfd342d4a5d2371cf21b33413c6caa239bdb35920a1"
-metafile = true
-
-[[files]]
 file = "resourcepacks/Canon-PC-Wallpapers.pw.toml"
 hash = "1b7970111d55d4f0b515a18e92394b6355f86b9f8fbf662285e8618a45880185"
 metafile = true
@@ -1142,13 +1129,26 @@ file = "resourcepacks/Cobblemon Interface.zip.rpo"
 hash = "cd23a448bda028590c96b9b2b7ecfb4f0456d6aad02b934283ffe47d4d88046f"
 
 [[files]]
+file = "resourcepacks/Cobblemon-Interface.pw.toml"
+hash = "4f3ac998696a1afc244b2089492578a469ed507334ef36d57cd669c9dc6faf23"
+metafile = true
+
+[[files]]
 file = "resourcepacks/Cobblemon-Interface-Modded.pw.toml"
 hash = "096c1bf473242e9397895eb4a04d57a97666b3df1071c33a6e36edd538cec694"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Cobblemon-Interface.pw.toml"
-hash = "4f3ac998696a1afc244b2089492578a469ed507334ef36d57cd669c9dc6faf23"
+file = "resourcepacks/COBBLEVERSE RCTmod RP.zip"
+hash = "2cec17def69ce520b07fab67eea8c51a94a410a981d50ca4673e463453530e7b"
+
+[[files]]
+file = "resourcepacks/COBBLEVERSE RP.zip"
+hash = "4ebef172f3b07df43b982507028c9296b5c65843ee81f81ed5aed340d842dc9a"
+
+[[files]]
+file = "resourcepacks/COBBLEVERSE-Soundtrack.pw.toml"
+hash = "de6e185cd6e3a3c6a33ebdfd342d4a5d2371cf21b33413c6caa239bdb35920a1"
 metafile = true
 
 [[files]]
@@ -1220,13 +1220,13 @@ hash = "7315078ef7b5d899414e8251202371f9b22e3bf0c71d0a6cd9397687e6927248"
 metafile = true
 
 [[files]]
+file = "resourcepacks/Pokemans RP.zip"
+hash = "d0c0268051da4ac0c2a47af803e179ec221e222dd680f4a041e97c2dac5d411b"
+
+[[files]]
 file = "resourcepacks/PokeRods3D.pw.toml"
 hash = "ed0b701326d0ec389ef2a5a51d1d7cac6dbb606cfa8a8b8cdbb65dcf286820ab"
 metafile = true
-
-[[files]]
-file = "resourcepacks/Pokemans RP.zip"
-hash = "d0c0268051da4ac0c2a47af803e179ec221e222dd680f4a041e97c2dac5d411b"
 
 [[files]]
 file = "servers.dat"
