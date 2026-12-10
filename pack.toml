@@ -1,12 +1,12 @@
 name = "Cobbleverse"
 author = "BPU-HELLO"
-version = "2026.12.11.0013"
+version = "2026.12.11.0226"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4c5032c93fd4b9056b53b1088f1d9b632c9daaf91fdf088c1ec046e5d7e3df20"
+hash = "89400acdf301713245a0402fe2a0efba49274df29439af9f7d26e8625f0411b3"
 
 [versions]
 fabric = "0.20.1"

@@ -676,11 +676,11 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleplus.jar"
-hash = "821750e2027d4cfd33eb44683a9801cc92b35cd8ba460079e4b64e35b1428566"
+hash = "241dbe0aaf98e7f04324cf2845c0b4ac47c4ef70d8019f60735e3a25cef417ea"
 
 [[files]]
 file = "mods/cobbleraid.jar"
-hash = "8ca2ccd47830455e8d30f6f9590e98109a481240709c93671f0fbdd98f10acec"
+hash = "46aaf96581a2015f5d8706388435c9439fb76b530b1980ad270a231354606bc4"
 
 [[files]]
 file = "mods/cobbleverse-badges.pw.toml"
